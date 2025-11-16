@@ -1,0 +1,73 @@
+Using device: cuda
+
+================================================================================
+                         PHASE 1: SOURCE-ONLY BASELINE
+================================================================================
+[Source-Only] Epoch 01: Train Loss=0.6465 | Val Loss=0.1083 | Val Acc=97.62%
+[Source-Only] Epoch 02: Train Loss=0.1416 | Val Loss=0.0639 | Val Acc=98.13%
+[Source-Only] Epoch 03: Train Loss=0.0999 | Val Loss=0.0504 | Val Acc=98.62%
+[Source-Only] Epoch 04: Train Loss=0.0801 | Val Loss=0.0400 | Val Acc=98.90%
+[Source-Only] Epoch 05: Train Loss=0.0718 | Val Loss=0.0400 | Val Acc=98.87%
+[Source-Only] Epoch 06: Train Loss=0.0649 | Val Loss=0.0356 | Val Acc=98.97%
+[Source-Only] Epoch 07: Train Loss=0.0578 | Val Loss=0.0344 | Val Acc=98.95%
+[Source-Only] Epoch 08: Train Loss=0.0550 | Val Loss=0.0369 | Val Acc=98.90%
+[Source-Only] Epoch 09: Train Loss=0.0526 | Val Loss=0.0328 | Val Acc=99.12%
+[Source-Only] Epoch 10: Train Loss=0.0463 | Val Loss=0.0306 | Val Acc=99.13%
+[Source-Only] Epoch 11: Train Loss=0.0464 | Val Loss=0.0300 | Val Acc=99.08%
+[Source-Only] Epoch 12: Train Loss=0.0431 | Val Loss=0.0314 | Val Acc=99.10%
+[Source-Only] Epoch 13: Train Loss=0.0422 | Val Loss=0.0314 | Val Acc=99.05%
+[Source-Only] Epoch 14: Train Loss=0.0417 | Val Loss=0.0289 | Val Acc=99.27%
+[Source-Only] Epoch 15: Train Loss=0.0374 | Val Loss=0.0300 | Val Acc=99.07%
+[Source-Only] Epoch 16: Train Loss=0.0381 | Val Loss=0.0311 | Val Acc=99.02%
+[Source-Only] Epoch 17: Train Loss=0.0349 | Val Loss=0.0319 | Val Acc=99.10%
+[Source-Only] Epoch 18: Train Loss=0.0332 | Val Loss=0.0326 | Val Acc=99.03%
+[Source-Only] Epoch 19: Train Loss=0.0363 | Val Loss=0.0262 | Val Acc=99.20%
+[Source-Only] Epoch 20: Train Loss=0.0332 | Val Loss=0.0312 | Val Acc=99.08%
+[Source-Only] Epoch 21: Train Loss=0.0325 | Val Loss=0.0263 | Val Acc=99.22%
+[Source-Only] Epoch 22: Train Loss=0.0293 | Val Loss=0.0310 | Val Acc=99.17%
+[Source-Only] Epoch 23: Train Loss=0.0315 | Val Loss=0.0264 | Val Acc=99.18%
+[Source-Only] Epoch 24: Train Loss=0.0297 | Val Loss=0.0293 | Val Acc=99.20%
+[Source-Only] Epoch 25: Train Loss=0.0287 | Val Loss=0.0269 | Val Acc=99.30%
+Early stopping triggered.
+
+--- Evaluating Source-Only Baseline Model ---
+  Source (MNIST) Test Accuracy:   99.32%
+  Target (MNIST-M) Test Accuracy: 48.97%  <-- DOMAIN GAP
+
+================================================================================
+                           PHASE 2: CDAN TRAINING
+================================================================================
+Generating t-SNE plot: Before Adaptation...
+Saved plot to: tsne_paper_before.png
+[CDAN] Epoch 01: cls_loss=0.659 | dom_loss=1.545 | src_val_loss=0.1091 | src_acc=97.07% | tgt_acc=46.10% | dom_acc=49.13%
+[CDAN] Epoch 02: cls_loss=0.187 | dom_loss=1.594 | src_val_loss=0.0946 | src_acc=97.20% | tgt_acc=56.38% | dom_acc=84.13%
+[CDAN] Epoch 03: cls_loss=0.191 | dom_loss=1.936 | src_val_loss=0.0921 | src_acc=97.15% | tgt_acc=53.69% | dom_acc=69.49%
+[CDAN] Epoch 04: cls_loss=0.196 | dom_loss=2.185 | src_val_loss=0.0973 | src_acc=97.07% | tgt_acc=66.60% | dom_acc=63.27%
+[CDAN] Epoch 05: cls_loss=0.206 | dom_loss=2.283 | src_val_loss=0.1057 | src_acc=96.90% | tgt_acc=64.94% | dom_acc=61.71%
+[CDAN] Epoch 06: cls_loss=0.199 | dom_loss=2.330 | src_val_loss=0.0843 | src_acc=97.55% | tgt_acc=71.93% | dom_acc=70.09%
+[CDAN] Epoch 07: cls_loss=0.207 | dom_loss=2.342 | src_val_loss=0.1013 | src_acc=96.98% | tgt_acc=72.72% | dom_acc=60.24%
+[CDAN] Epoch 08: cls_loss=0.220 | dom_loss=2.325 | src_val_loss=0.0931 | src_acc=97.15% | tgt_acc=74.75% | dom_acc=69.84%
+[CDAN] Epoch 09: cls_loss=0.220 | dom_loss=2.383 | src_val_loss=0.0947 | src_acc=97.20% | tgt_acc=76.66% | dom_acc=74.99%
+[CDAN] Epoch 10: cls_loss=0.218 | dom_loss=2.328 | src_val_loss=0.1366 | src_acc=96.18% | tgt_acc=73.51% | dom_acc=57.76%
+[CDAN] Epoch 11: cls_loss=0.224 | dom_loss=2.345 | src_val_loss=0.0978 | src_acc=97.47% | tgt_acc=76.09% | dom_acc=69.82%
+[CDAN] Epoch 12: cls_loss=0.229 | dom_loss=2.396 | src_val_loss=0.1181 | src_acc=96.72% | tgt_acc=76.16% | dom_acc=78.21%
+[CDAN] Epoch 13: cls_loss=0.217 | dom_loss=2.403 | src_val_loss=0.0905 | src_acc=97.37% | tgt_acc=79.07% | dom_acc=62.79%
+[CDAN] Epoch 14: cls_loss=0.232 | dom_loss=2.304 | src_val_loss=0.0849 | src_acc=97.48% | tgt_acc=80.88% | dom_acc=73.84%
+[CDAN] Epoch 15: cls_loss=0.215 | dom_loss=2.369 | src_val_loss=0.1074 | src_acc=96.70% | tgt_acc=78.03% | dom_acc=70.04%
+[CDAN] Epoch 16: cls_loss=0.220 | dom_loss=2.303 | src_val_loss=0.1033 | src_acc=96.88% | tgt_acc=79.21% | dom_acc=67.34%
+[CDAN] Epoch 17: cls_loss=0.240 | dom_loss=2.420 | src_val_loss=0.1275 | src_acc=96.08% | tgt_acc=75.97% | dom_acc=64.28%
+[CDAN] Epoch 18: cls_loss=0.241 | dom_loss=2.385 | src_val_loss=0.1027 | src_acc=96.93% | tgt_acc=81.49% | dom_acc=79.35%
+[CDAN] Epoch 19: cls_loss=0.232 | dom_loss=2.305 | src_val_loss=0.1284 | src_acc=96.28% | tgt_acc=74.29% | dom_acc=71.22%
+[CDAN] Epoch 20: cls_loss=0.231 | dom_loss=2.350 | src_val_loss=0.1197 | src_acc=96.50% | tgt_acc=79.25% | dom_acc=70.05%
+Early stopping triggered after epoch 20.
+
+--- Final Evaluation After CDAN ---
+  Source (MNIST) Test Accuracy:   97.77%
+  Target (MNIST-M) Test Accuracy: 81.69%
+  Final Domain Accuracy:          73.84% (Closer to 50% is better)
+
+  IMPROVEMENT over Source-Only: +32.72%
+Generating t-SNE plot: After Adaptation...
+Saved plot to: tsne_paper_after.png
+
+Model saved to checkpoints/best_cdan_final.pth
